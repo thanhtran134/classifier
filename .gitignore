@@ -1,0 +1,5 @@
+.env
+.env.*
+.venv
+__pycache__
+134.pem
